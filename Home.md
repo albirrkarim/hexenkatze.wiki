@@ -150,6 +150,5 @@ Gambaran umum game yang akan dibuat. Item akan jatuh dari atas dan player akan m
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/sleding.jpg|alt=slide]] 
 
 Gambar ketika musuh akan menyerang player dari kanan atau kiri dengan interval statis
-[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/drop_pedang.jpeg|alt=dropSword]]
-[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/drop_pedang.jpeg]
+[[https://github.com/albirrkarim/hexenkatze/blob/master/your%20assets/drop_pedang.png|alt=dropSword]]
 Gambar ketika player menerima item seperti makanan , ikan, air, tulang, pedang
