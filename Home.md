@@ -151,5 +151,5 @@ Gambaran umum game yang akan dibuat. Item akan jatuh dari atas dan player akan m
 
 Gambar ketika musuh akan menyerang player dari kanan atau kiri dengan interval statis
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/drop_pedang.jpeg|alt=dropSword]]
-
+[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/drop_pedang.jpeg]
 Gambar ketika player menerima item seperti makanan , ikan, air, tulang, pedang
