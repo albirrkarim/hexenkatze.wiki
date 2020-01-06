@@ -134,7 +134,7 @@ Ini adalah karakter musuh utama (anjing) yang akan menjadi lawan dari karakter u
 ### 4.2 AUDIO
 
 * SFX :
-** Sound effect saat pemain terkena tulang
+   * Sound effect saat pemain terkena tulang
 ** Sound effect saat pemain terkena ikan
 ** Sound effect saat pemain terkena makanan kucing
 ** Sound effect saat pemain terkena SwordPlus
