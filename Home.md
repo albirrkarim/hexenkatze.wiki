@@ -108,7 +108,7 @@ Gambar makanan kucing berfungsi untuk menambah nyawa kucing / player
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Game%20Over.png|alt=gameOver]]
 
 * Game Play
-[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Game%20Play|alt=play]]
+[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Game%20Play.png|alt=play]]
 
 * Win Screen
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Winner.png|alt=winner]]
@@ -132,12 +132,14 @@ Ini adalah karakter utama yang akan dimainkan oleh player dalam permainan ini
 Ini adalah karakter musuh utama (anjing) yang akan menjadi lawan dari karakter utama dalam permainan ini
 
 ### 4.2 AUDIO
-* Music :
-Backsound saat tidak berhadapan dengan Bos
-Backsound saat berhadapan dengan Bos
 
 * SFX :
-Game Over
+Sound effect saat pemain terkena tulang
+Sound effect saat pemain terkena ikan
+Sound effect saat pemain terkena makanan kucing
+Sound effect saat pemain terkena SwordPlus
+Sound effect saat pemain terkena SwordMin
+Sound effect saat pemain menabrak anjing
 
 ## Chapter 5 : Stage
 ### a.	Gambaran umum
