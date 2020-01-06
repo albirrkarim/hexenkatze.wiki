@@ -144,11 +144,12 @@ Game Over
 Stage dalam game ini terbagi menjadi 3 yaitu easy, normal, hard. Yang membedakan dalam setiap stage nya yaitu drop rate item yang akan semakin cepat bila semakin susah. Karena semakin cepat drop item makan kemungkinan terkena item negatif semakin besar dan membuat darah semakin cepat habis dikarenakan diserang oleh anjing. 
 
 ### b.	Pola stage
-[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/drop.jpeg|alt=drop]]
+[[https://github.com/albirrkarim/hexenkatze/blob/master/your%20assets/drop.png|alt=drop]]
 
 Gambaran umum game yang akan dibuat. Item akan jatuh dari atas dan player akan menggerakan karakter dibawah.
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/sleding.jpg|alt=slide]] 
 
 Gambar ketika musuh akan menyerang player dari kanan atau kiri dengan interval statis
 [[https://github.com/albirrkarim/hexenkatze/blob/master/your%20assets/drop_pedang.png|alt=dropSword]]
+
 Gambar ketika player menerima item seperti makanan , ikan, air, tulang, pedang
