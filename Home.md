@@ -85,7 +85,7 @@ Gambar tulang berfungsi sebagai tantangan untuk pemain . Jika karakter utama / p
 
 Gambar makanan kucing berfungsi untuk menambah nyawa kucing / player
 
-[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/cherry-5.png|alt=flow]]
+<img src="https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/cherry-5.png" width="400">
 
 Gambar chery akan tampil ketika penyihir menyerang anjing untuk menggagalkan serangan anjing
 
