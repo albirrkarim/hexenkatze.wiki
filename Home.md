@@ -85,7 +85,7 @@ Gambar tulang berfungsi sebagai tantangan untuk pemain . Jika karakter utama / p
 
 Gambar makanan kucing berfungsi untuk menambah nyawa kucing / player
 
-<img src="https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Environment/Sunnyland/artwork/Sprites/Items/cherry/cherry-5.png" width = "200" height = "200">
+[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/cherry-5.png|alt=flow]]
 
 Gambar chery akan tampil ketika penyihir menyerang anjing untuk menggagalkan serangan anjing
 
