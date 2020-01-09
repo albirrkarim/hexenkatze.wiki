@@ -10,7 +10,7 @@
 
 ## Chapter 1 : Game Overview
 ### a.	Perkenalan
-Permainan 2D yang bertemakan tentang penyihir kucing yang berusaha mengumpulkan kembali kekuatan nya yang hilang sehingga dapat mengalahkan anjing yang telah membuat Penyihir kucing kehilangan kekuatan nya. Tentu saja anjing akan menghalangi penyihir kucing dengan menyerang kucing dalam pengumpulan kekuatannya. 
+Permainan 2D yang bertemakan tentang penyihir kucing yang berusaha mengumpulkan kembali kekuatan nya yang hilang sehingga dapat mengalahkan anjing yang telah membuat Penyihir kucing kehilangan kekuatan nya. Tentu saja anjing akan menghalangi penyihir kucing dengan menyerang kucing dalam pengumpulan kekuatannya. Akan tetapi penyihir kucing tidak akan diam saja dengan serangan dari anjing, dia dapat menyerang dengan kekuatan yang dikumpulkan.
 
 ### b.	Objektif permainan
 Objektif permainan ini adalah kucing mampu mempertahankan bar HP agar tidak habis hingga bar attack akan penuh dan membuat i anjing kalah dengan kekuatan penuh dari kucing. 
@@ -85,6 +85,10 @@ Gambar tulang berfungsi sebagai tantangan untuk pemain . Jika karakter utama / p
 
 Gambar makanan kucing berfungsi untuk menambah nyawa kucing / player
 
+<img src="https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Environment/Sunnyland/artwork/Sprites/Items/cherry/cherry-5.png" width = "200" height = "200">
+
+Gambar chery akan tampil ketika penyihir menyerang anjing untuk menggagalkan serangan anjing
+
 ### j.	Screen Flow
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Scene%20Flow.png|alt=flow]]
 
@@ -119,6 +123,15 @@ Gambar makanan kucing berfungsi untuk menambah nyawa kucing / player
 * Credit
 [[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/Credit.png|alt=credit]]
 
+* Stage Easy
+[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/easy.png|alt=stage_easy]]
+
+* Stage Normal
+[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/medium.png|alt=stage_normal]]
+
+* Stage Hard
+[[https://github.com/albirrkarim/hexenkatze/blob/master/Assets/Image/Scene%20FLow/hard.png|alt=stage_hard]]
+
 ## Chapter 4 : Karakter dan Suara
 ### 4.1 Characters
 #### 4.1.1 Main Character
@@ -139,11 +152,12 @@ Ini adalah karakter musuh utama (anjing) yang akan menjadi lawan dari karakter u
    * Sound effect saat pemain terkena makanan kucing
    * Sound effect saat pemain terkena SwordPlus
    * Sound effect saat pemain terkena SwordMin
-   * Sound effect saat pemain menabrak anjing
+   * Sound effect saat pemain menabrak Anjing
+   * Sound effect saat pemain menyerang anjing
 
 ## Chapter 5 : Stage
 ### a.	Gambaran umum
-Stage dalam game ini terbagi menjadi 3 yaitu easy, normal, hard. Yang membedakan dalam setiap stage nya yaitu drop rate item yang akan semakin cepat bila semakin susah. Karena semakin cepat drop item makan kemungkinan terkena item negatif semakin besar dan membuat darah semakin cepat habis dikarenakan diserang oleh anjing. 
+Stage dalam game ini terbagi menjadi 3 yaitu easy, normal, hard. Yang membedakan dalam setiap stage nya yaitu drop rate item yang akan semakin cepat bila semakin susah. Karena semakin cepat drop item makan kemungkinan terkena item negatif semakin besar dan membuat darah semakin cepat habis dikarenakan diserang oleh anjing. Meskipun begitu, penyihir kucing dapat menyerang anjing dengan kekuatan yang terkumpul sehingga dapat menggagalkan serangan anjing.
 
 ### b.	Pola stage
 [[https://github.com/albirrkarim/hexenkatze/blob/master/your%20assets/drop.png|alt=drop]]
